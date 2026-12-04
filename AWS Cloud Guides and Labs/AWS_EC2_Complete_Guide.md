@@ -448,15 +448,3 @@ SCALING:    Launch Template + Multi-AZ Auto Scaling Group + ALB (L7) / NLB (L4) 
 ```
 
 ---
-
-## 16. Suggested Teaching Session Flow (≈ 2.5–3 Hours)
-
-| Time | Module | Teaching Aid / Demo |
-|---|---|---|
-| **0:00–0:25** | EC2 Mental Model, Instance Families & Graviton | **Slides 1–4**: Live AWS Console walkthrough of instance types |
-| **0:25–0:55** | AMIs, Lifecycle States & User Data Bootstrapping | **Slides 5–6 + Lab 1**: Launch Nginx server with User Data |
-| **0:55–1:25** | Storage Deep Dive: EBS (`gp3`/`io2`), Snapshots, Instance Store, EFS | **Slides 7–8 + Lab 3**: Attach, live-resize & snapshot EBS |
-| **1:25–1:40** | *Break & Q&A* | — |
-| **1:40–2:10** | Security Hardening: IAM Roles, IMDSv2 & SSM Session Manager | **Slides 9–10 + Lab 2**: Shell into EC2 with port 22 closed |
-| **2:10–2:35** | Purchasing Models (Spot/Savings Plans), Placement Groups & ASG | **Slides 11–14**: Architecture whiteboard & Spot interruption flow |
-| **2:35–3:00** | Production Gotchas, Golden AMIs & Rapid-Fire Interview Drills | **Slides 15–16 + Lab 4**: Bake Golden AMI & run Q&A quiz |
