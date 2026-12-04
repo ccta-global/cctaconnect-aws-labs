@@ -1124,14 +1124,3 @@ TRANSFER:   Data IN = Free | Same-Region AWS = Free | S3 → CloudFront = Free |
 
 ---
 
-## 23. Suggested Session Flow (≈ 2.5–3 Hours)
-
-| Time | Module | Hands-On / Diagram Focus |
-|---|---|---|
-| **0:00–0:20** | Storage Fundamentals, Consistency & Limits | **Lab 1**: Bucket baseline, checksums & Conditional Writes |
-| **0:20–0:50** | Storage Classes, Lifecycle & FinOps | **Lab 3 & 4**: Lifecycle rules + low-level Multipart Upload |
-| **0:50–1:30** | Security Deep Dive, CORS & VPC Networking | **Lab 5**: HTTPS Bucket Policy, CORS & Presigned URLs |
-| **1:30–1:45** | *Break & Q&A* | — |
-| **1:45–2:15** | Versioning, Object Lock & Replication | **Lab 2, 6 & 7**: Delete Markers, Object Lock WORM & CRR |
-| **2:15–2:45** | Observability, Access Points & Modern S3 | **Lab 8 & 9**: Server Access Logs, EventBridge & Access Points |
-| **2:45–3:00+** | Rapid-Fire Senior Interview Drills | Troubleshooting `403` vs `404`, CORS errors & scale designs |
