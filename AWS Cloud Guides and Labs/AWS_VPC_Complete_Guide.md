@@ -550,14 +550,3 @@ DEBUGGING:  VPC Flow Logs (metadata ACCEPT/REJECT) | Reachability Analyzer (hop-
 
 ---
 
-## 17. Suggested Teaching Session Flow (≈ 2.5–3 Hours)
-
-| Time | Module | Teaching Aid / Demo |
-|---|---|---|
-| **0:00–0:20** | The Gated Community Analogy & CIDR Basics | **Slides 1–4**: Interactive IP/Subnet calculator exercise |
-| **0:20–0:50** | VPC, Subnets, Route Tables, IGW vs. NAT GW | **Slides 5–7 + Lab 1 & 2**: Build custom VPC live in CLI |
-| **0:50–1:25** | Security Groups vs. NACLs (Stateful vs. Stateless) | **Slides 8–9 + Lab 3**: SG chaining & NACL ephemeral port demo |
-| **1:25–1:40** | *Break & Q&A* | — |
-| **1:40–2:10** | VPC Endpoints, Peering vs. Transit Gateway & Hybrid | **Slides 10–12 + Lab 4 & 5**: Free S3 Endpoint & Peering |
-| **2:10–2:35** | Flow Logs, Reachability Analyzer & Production Mistakes | **Slides 13–14**: Live troubleshooting scenarios |
-| **2:35–3:00** | Rapid-Fire Interview Drills & Architecture Whiteboard | **Slide 15**: Student whiteboard challenge |
